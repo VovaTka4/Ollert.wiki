@@ -1,6 +1,6 @@
 Добро пожаловать на wiki проекта Ollert!  
 Здесь вы можете найти всю информацию о проекте!  
- Содержание wiki:  
+ Содержание wiki:
 * [About](https://github.com/VovaTka4/Ollert/wiki/About)
 * [Documentation](https://github.com/VovaTka4/Ollert/wiki/Documentation)
 * [Team](https://github.com/VovaTka4/Ollert/wiki/Team)
