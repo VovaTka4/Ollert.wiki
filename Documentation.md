@@ -1,2 +1,2 @@
 # Структура Git репозитория
-![](https://drive.google.com/file/d/142MJU8FGSk9UTlpFFIbwS9aQbPQJyPHe/view?usp=sharing)
+![photo1708429992](https://github.com/VovaTka4/Ollert/assets/93123896/d4b2e972-6472-480b-83ca-bfb674ca8f35)
