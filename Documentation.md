@@ -1,2 +1,5 @@
 # Структура Git репозитория
 ![photo1708429992](https://github.com/VovaTka4/Ollert/assets/93123896/d4b2e972-6472-480b-83ca-bfb674ca8f35)
+
+# UML диаграмма клиента
+![image](https://github.com/VovaTka4/Ollert/assets/145435647/29936fff-832b-4efb-8fd3-1ffe068307d3)
