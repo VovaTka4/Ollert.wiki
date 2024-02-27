@@ -3,3 +3,6 @@
 
 # UML диаграмма клиента
 ![image](https://github.com/VovaTka4/Ollert/assets/145435647/29936fff-832b-4efb-8fd3-1ffe068307d3)
+
+# UseCase диаграмма
+![image](https://github.com/VovaTka4/Ollert/assets/145435647/ddb170a4-0056-49de-9a0c-2c752baf9033)
