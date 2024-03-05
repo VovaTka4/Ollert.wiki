@@ -9,3 +9,7 @@
 
 # UML диаграмма клиента
 ![image](https://github.com/VovaTka4/Ollert/assets/145435647/513f15a1-906a-4d59-9438-e51d60d31e46)
+
+#Database diagram
+![database_ER drawio](https://github.com/VovaTka4/Ollert/assets/145435647/d28bb089-d7a2-4d5a-ae7b-0ae511142d13)
+
