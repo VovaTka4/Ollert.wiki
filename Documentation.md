@@ -15,3 +15,6 @@
 
 # Doxygen
 https://drive.google.com/drive/folders/15ntz5X0pj-yzerKwhleMGmg_JxvVp1wI?usp=drive_link
+
+# Спецификация требований
+https://docs.google.com/document/d/1N3bBErbMQzw4eY7yF_Pw4Oc5loge8Bq9/edit?usp=drive_link&ouid=103906825675380364033&rtpof=true&sd=true
