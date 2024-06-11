@@ -23,3 +23,5 @@ https://docs.google.com/document/d/1N3bBErbMQzw4eY7yF_Pw4Oc5loge8Bq9/edit?usp=dr
 https://docs.google.com/spreadsheets/d/1tIO4xZUnuVERTyUMdZwdyQ49Kq92lNY4/edit?usp=drive_link&ouid=103906825675380364033&rtpof=true&sd=true
 
 # Стратегия тестирования
+
+# Тест-план
