@@ -29,3 +29,4 @@ https://docs.google.com/spreadsheets/d/1CZ_nQWZX944K3v3CbzVwD3Z1lOIPuSH0/edit?us
 
 
 # Чек-лист
+https://docs.google.com/spreadsheets/d/14Hs6xJl3VZ33X0hamT9e4Qooog9InWDT/edit?usp=drive_link&ouid=103906825675380364033&rtpof=true&sd=true
