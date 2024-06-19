@@ -30,3 +30,6 @@ https://docs.google.com/document/d/1E2KFlvrO_GjuDiFHBYwZ1ISA-oP38N02/edit?usp=sh
 
 # Чек-лист
 https://docs.google.com/spreadsheets/d/14Hs6xJl3VZ33X0hamT9e4Qooog9InWDT/edit?usp=drive_link&ouid=103906825675380364033&rtpof=true&sd=true
+
+# Описание сервера: реализуемые функции и протокол взаимодействия с клиентом
+https://docs.google.com/document/d/1WKQARd4mxcxUzAjs9BCpZSTfRAZdDa2O/edit?usp=sharing&ouid=109155631939868534592&rtpof=true&sd=true
